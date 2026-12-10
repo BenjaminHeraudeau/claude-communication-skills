@@ -1,0 +1,40 @@
+# Web marketing glossary
+
+- **Traffic acquisition**: actions aimed at attracting visitors to a website.
+- **Affiliation**: websites (affiliates) promote an offer in exchange for a commission.
+- **Backlink**: a link from an external site to yours.
+- **Benchmarking**: analysis of best practices to draw inspiration from them.
+- **CTR (Click Through Rate)**: % of clicks relative to impressions.
+- **Conversion**: an action completed by the user (purchase, sign-up…).
+- **Display**: graphic ads (banners, videos) on partner sites.
+- **Google Ads**: Google's paid advertising platform.
+- **Google Analytics**: audience and web performance measurement tool.
+- **Hn (tags)**: HTML heading tags (H1 to H6) that structure content.
+- **HTTP/HTTPS**: protocol; HTTPS = secure site.
+- **Search intent**: the real intention behind a query (informational, commercial, transactional, navigational).
+- **Keyword**: term searched by internet users.
+- **KPI**: performance indicator.
+- **Landing page**: the page where the user arrives after clicking an ad.
+- **Lead**: an identifiable prospect (email, phone…).
+- **Long tail**: long, precise keywords with little competition.
+- **Meta description**: short text under a page's title in Google.
+- **Meta title**: a page's title displayed in Google.
+- **Influencer marketing**: collaborating with influencers to promote a product.
+- **Native advertising**: advertising integrated naturally into editorial content.
+- **Netlinking**: strategy to obtain inbound links (SEO).
+- **Persona**: a fictional portrait of a typical customer.
+- **Quality Score**: Google's rating of an ad's relevance.
+- **Retargeting**: re-targeting visitors who did not convert.
+- **ROI**: return on investment.
+- **SEA**: advertising on search engines.
+- **SEO**: optimisation for organic search ranking.
+- **SERP**: a search engine results page.
+- **Responsive site**: adapts to the screen size.
+- **Conversion rate**: % of users who completed the desired action.
+- **Qualified traffic**: traffic of users who are genuinely interested.
+- **UX**: overall quality of the user experience.
+- **URL**: the address of a web page.
+- **CPC / CPM / CPL / CPS / CPV**: cost per click / per thousand impressions / per lead / per sale / per view.
+- **TTR**: transformation rate (conversion rate). **AOV**: average order value. **IPO**: items per order.
+- **Cross-selling**: complementary sale. **Up-selling**: moving up the range.
+- **Guest checkout**: ordering without creating an account.
