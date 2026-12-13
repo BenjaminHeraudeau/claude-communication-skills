@@ -7,8 +7,6 @@
 > [!NOTE]
 > From a client brief to a finished poster: each skill captures a proven professional method that Claude loads only when a task calls for it. They come from a communication and advertising bachelor's coursework, with the projects set aside and only the reusable procedures kept.
 
-* * *
-
 ## Quickstart
 
 ### 1. Pick a skill
@@ -35,8 +33,6 @@ Here is a client brief for a solid-soap brand. Build the audit and a crossed SWO
 
 > [!TIP]
 > You do not need to name the skill. Describe your task and Claude loads the matching skill by itself.
-
-* * *
 
 ## Contents
 
@@ -119,8 +115,6 @@ skills/
 > [!NOTE]
 > **Fictional examples and placeholders.** The running example in `communication-strategy` (Odette, a solid-soap brand) is invented, and its creative-brief headings were reconstructed from the source material and are flagged as such.
 
-* * *
-
 ## Contributing
 
 Contributions are welcome: fix a figure, add a platform sheet, translate a skill, or propose a new method. Read [CONTRIBUTING.md](CONTRIBUTING.md) for the standards, the sign-off and the licensing of contributions.
@@ -139,8 +133,11 @@ Contributions are welcome: fix a figure, add a platform sheet, translate a skill
 ## Star History
 
 <a href="https://www.star-history.com/#BenjaminHeraudeau/communication-skills&Date">
-  <img alt="Communication Skills star history" src="https://api.star-history.com/svg?repos=BenjaminHeraudeau/communication-skills&type=Date&theme=dark#gh-dark-mode-only" />
-  <img alt="Communication Skills star history" src="https://api.star-history.com/svg?repos=BenjaminHeraudeau/communication-skills&type=Date#gh-light-mode-only" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=BenjaminHeraudeau/communication-skills&type=Date&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=BenjaminHeraudeau/communication-skills&type=Date" />
+    <img alt="Communication Skills star history" src="https://api.star-history.com/svg?repos=BenjaminHeraudeau/communication-skills&type=Date" />
+  </picture>
 </a>
 
 ## License
