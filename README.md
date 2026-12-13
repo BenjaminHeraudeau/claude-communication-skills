@@ -132,8 +132,8 @@ Contributions are welcome: fix a figure, add a platform sheet, translate a skill
 
 ## Star History
 
-![Communication Skills star history](https://api.star-history.com/svg?repos=BenjaminHeraudeau/communication-skills&type=Date&theme=dark#gh-dark-mode-only)
-![Communication Skills star history](https://api.star-history.com/svg?repos=BenjaminHeraudeau/communication-skills&type=Date#gh-light-mode-only)
+[![Communication Skills star history](https://api.star-history.com/svg?repos=BenjaminHeraudeau/communication-skills&type=Date&theme=dark)](https://github.com/BenjaminHeraudeau/communication-skills/stargazers#gh-dark-mode-only)
+[![Communication Skills star history](https://api.star-history.com/svg?repos=BenjaminHeraudeau/communication-skills&type=Date)](https://github.com/BenjaminHeraudeau/communication-skills/stargazers#gh-light-mode-only)
 
 ## License
 
