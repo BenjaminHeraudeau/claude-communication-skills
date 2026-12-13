@@ -1,20 +1,11 @@
 # Communication Skills
 
-<div align="center">
-
-**Six open-source Claude skills for communication strategy, digital marketing, social media, copywriting, graphic design and advertising creation.**
-
 [![Stars](https://img.shields.io/github/stars/BenjaminHeraudeau/communication-skills?style=flat&logo=github&color=yellow)](https://github.com/BenjaminHeraudeau/communication-skills/stargazers)
 [![Forks](https://img.shields.io/github/forks/BenjaminHeraudeau/communication-skills?style=flat&logo=github&color=blue)](https://github.com/BenjaminHeraudeau/communication-skills/network/members)
-[![Views](https://hits.sh/github.com/BenjaminHeraudeau/communication-skills.svg?style=flat&label=views&color=8250df)](https://hits.sh/github.com/BenjaminHeraudeau/communication-skills/)
-[![Last commit](https://img.shields.io/github/last-commit/BenjaminHeraudeau/communication-skills?style=flat&color=brightgreen)](https://github.com/BenjaminHeraudeau/communication-skills/commits/main)
-[![Issues](https://img.shields.io/github/issues/BenjaminHeraudeau/communication-skills?style=flat&color=orange)](https://github.com/BenjaminHeraudeau/communication-skills/issues)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat)](https://github.com/BenjaminHeraudeau/communication-skills/pulls)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey?style=flat)](LICENSE)
 
-</div>
-
-From a client brief to a finished poster: each skill captures a proven professional method that Claude loads only when a task calls for it. They come from the coursework of a communication and advertising bachelor's programme, with the projects set aside and only the reusable procedures kept.
+> [!NOTE]
+> From a client brief to a finished poster: each skill captures a proven professional method that Claude loads only when a task calls for it. They come from a communication and advertising bachelor's coursework, with the projects set aside and only the reusable procedures kept.
 
 * * *
 
@@ -42,15 +33,15 @@ cp -r communication-skills/skills/* ~/.claude/skills/
 Here is a client brief for a solid-soap brand. Build the audit and a crossed SWOT.
 ```
 
+> [!TIP]
+> You do not need to name the skill. Describe your task and Claude loads the matching skill by itself.
+
 * * *
 
 ## Contents
 
 - [What Are Claude Skills?](#what-are-claude-skills)
 - [Skills](#skills)
-  - [Strategy and Marketing](#strategy-and-marketing)
-  - [Writing and Content](#writing-and-content)
-  - [Design and Creation](#design-and-creation)
 - [Example Prompts](#example-prompts)
 - [How It Works](#how-it-works)
 - [Design Principles](#design-principles)
@@ -67,20 +58,14 @@ Only a name and a one-line description stay in context at all times. When your r
 
 ## Skills
 
-### Strategy and Marketing
-
-- [communication-strategy](skills/communication-strategy) - Turn a brief into a defensible recommendation: brief reading, audit ("so what?"), crossed SWOT, problem statement, objectives, core target, FCB grid, SMART KPIs, insight, creative brief, concept, POEM media strategy, schedule and budget.
-- [digital-marketing](skills/digital-marketing) - Plan and optimise a website or e-shop: marketing plan, competitor study and benchmark, personas, SEO, SEA (Google Ads), acquisition levers, landing pages, homepage, checkout funnel and KPIs.
-- [social-media](skills/social-media) - Build a social or influence strategy: platform choice and algorithms, star content format, hooks, editorial calendar, newsjacking, influencer selection, collaboration types, French influencer law, AI labelling and community management.
-
-### Writing and Content
-
-- [conception-redaction](skills/conception-redaction) - Write texts that persuade, from editorial line to proofreading: tone and angle, facts and humanising, journalistic genres, interviews and portraits, figures of speech, puns and wordplay, headlines, slogans, and brand content by channel (podcast, blog, newsletter, press mailing, LinkedIn).
-
-### Design and Creation
-
-- [graphic-design](skills/graphic-design) - Design, critique or fix a visual: typography (Thibaudeau and Vox-Atypi), 11 composition principles, colour harmonies, WCAG accessibility, DTP pipeline, print preparation and case studies.
-- [advertising-creation](skills/advertising-creation) - Create a brand and its poster campaign: brand name, baseline, moodboard, logo, then A4 posters, always 3 proposals per step with a justification, plus 13 creative mechanisms from reference ads.
+| Skill | Use it when you need to… | Covers |
+|---|---|---|
+| [`communication-strategy`](skills/communication-strategy) | Turn a brief into a defensible recommendation | Brief reading, audit ("so what?"), crossed SWOT, problem statement, objectives, core target, FCB grid, SMART KPIs, insight, creative brief, concept, POEM media strategy, schedule, budget |
+| [`digital-marketing`](skills/digital-marketing) | Plan and optimise a website or e-shop | Digital marketing plan, competitor study and benchmark, personas, SEO, SEA (Google Ads), acquisition levers, landing pages, homepage, checkout funnel, KPIs |
+| [`social-media`](skills/social-media) | Build a social or influence strategy | Platform choice and algorithms, star content format, hooks, editorial calendar, newsjacking, influencer selection, collaboration types, French influencer law, AI labelling, community management |
+| [`conception-redaction`](skills/conception-redaction) | Write texts that persuade, from editorial line to proofreading | Tone and angle, facts and humanising, journalistic genres, interviews and portraits, figures of speech, puns and wordplay, headlines, slogans, brand content by channel (podcast, blog, newsletter, press mailing, LinkedIn) |
+| [`graphic-design`](skills/graphic-design) | Design, critique or fix a visual | Typography (Thibaudeau and Vox-Atypi), 11 composition principles, colour harmonies, WCAG accessibility, DTP pipeline, print preparation, case studies |
+| [`advertising-creation`](skills/advertising-creation) | Create a brand and its poster campaign | Brand name, baseline, moodboard, logo, then A4 posters, always 3 proposals per step with a justification, plus 13 creative mechanisms from reference ads |
 
 ## Example Prompts
 
@@ -125,10 +110,14 @@ skills/
 
 ## Good to Know
 
-- **Dated figures.** Platform statistics in `social-media` and `conception-redaction` come from 2023-2025 material and are flagged "re-verify". Check them before quoting them in a client deliverable.
-- **French context.** The influencer law of June 2023 and the RGAA accessibility rules are specific to France and the EU. The methods themselves are universal.
-- **Fictional examples.** The running example in `communication-strategy` (Odette, a solid-soap brand) is invented.
-- **Placeholders.** The creative-brief headings in `communication-strategy` were reconstructed from the source material and are flagged as such.
+> [!WARNING]
+> **Dated figures.** Platform statistics in `social-media` and `conception-redaction` come from 2023-2025 material and are flagged "re-verify". Check them before quoting them in a client deliverable.
+
+> [!NOTE]
+> **French context.** The influencer law of June 2023 and the RGAA accessibility rules are specific to France and the EU. The methods themselves are universal.
+
+> [!NOTE]
+> **Fictional examples and placeholders.** The running example in `communication-strategy` (Odette, a solid-soap brand) is invented, and its creative-brief headings were reconstructed from the source material and are flagged as such.
 
 * * *
 
@@ -144,26 +133,25 @@ Contributions are welcome: fix a figure, add a platform sheet, translate a skill
 4. Sign off your commits (`git commit -s`).
 5. Open a pull request that says what changed and why.
 
+> [!TIP]
+> Small, focused pull requests are reviewed and merged faster.
+
 ## Star History
 
 <a href="https://www.star-history.com/#BenjaminHeraudeau/communication-skills&Date">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=BenjaminHeraudeau/communication-skills&type=Date&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=BenjaminHeraudeau/communication-skills&type=Date" />
-    <img alt="Communication Skills star history" src="https://api.star-history.com/svg?repos=BenjaminHeraudeau/communication-skills&type=Date" />
-  </picture>
+  <img alt="Communication Skills star history" src="https://api.star-history.com/svg?repos=BenjaminHeraudeau/communication-skills&type=Date&theme=dark#gh-dark-mode-only" />
+  <img alt="Communication Skills star history" src="https://api.star-history.com/svg?repos=BenjaminHeraudeau/communication-skills&type=Date#gh-light-mode-only" />
 </a>
 
 ## License
 
 This work is licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](LICENSE). You can copy, modify, share and use it commercially, as long as you give credit, link to the license and indicate if you made changes.
 
-### How to credit
-
-Add a line like this wherever you reuse or adapt the skills (README, documentation, repository, website):
-
-```text
-Based on "Communication Skills" by Benjamin Héraudeau
-(https://github.com/BenjaminHeraudeau/communication-skills), licensed under CC BY 4.0.
-Changes: <describe what you changed>.
-```
+> [!IMPORTANT]
+> Credit is required for any reuse or adaptation. Add a line like this to your README, documentation, repository or website:
+>
+> ```text
+> Based on "Communication Skills" by Benjamin Héraudeau
+> (https://github.com/BenjaminHeraudeau/communication-skills), licensed under CC BY 4.0.
+> Changes: <describe what you changed>.
+> ```
