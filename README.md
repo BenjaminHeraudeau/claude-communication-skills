@@ -132,13 +132,8 @@ Contributions are welcome: fix a figure, add a platform sheet, translate a skill
 
 ## Star History
 
-<a href="https://www.star-history.com/#BenjaminHeraudeau/communication-skills&Date">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=BenjaminHeraudeau/communication-skills&type=Date&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=BenjaminHeraudeau/communication-skills&type=Date" />
-    <img alt="Communication Skills star history" src="https://api.star-history.com/svg?repos=BenjaminHeraudeau/communication-skills&type=Date" />
-  </picture>
-</a>
+![Communication Skills star history](https://api.star-history.com/svg?repos=BenjaminHeraudeau/communication-skills&type=Date&theme=dark#gh-dark-mode-only)
+![Communication Skills star history](https://api.star-history.com/svg?repos=BenjaminHeraudeau/communication-skills&type=Date#gh-light-mode-only)
 
 ## License
 
