@@ -61,7 +61,7 @@ Only a name and a one-line description stay in context at all times. When your r
 | [`social-media`](skills/social-media) | Build a social or influence strategy | Platform choice and algorithms, star content format, hooks, editorial calendar, newsjacking, influencer selection, collaboration types, French influencer law, AI labelling, community management |
 | [`conception-redaction`](skills/conception-redaction) | Write texts that persuade, from editorial line to proofreading | Tone and angle, facts and humanising, journalistic genres, interviews and portraits, figures of speech, puns and wordplay, headlines, slogans, brand content by channel (podcast, blog, newsletter, press mailing, LinkedIn) |
 | [`graphic-design`](skills/graphic-design) | Design, critique or fix a visual | Typography (Thibaudeau and Vox-Atypi), 11 composition principles, colour harmonies, WCAG accessibility, DTP pipeline, print preparation, case studies |
-| [`advertising-creation`](skills/advertising-creation) | Create a brand and its poster campaign | Brand name, baseline, moodboard, logo, then A4 posters, always 3 proposals per step with a justification, plus 13 creative mechanisms from reference ads |
+| [`advertising-creation`](skills/advertising-creation) | Create a brand and its poster campaign | Brand name, baseline, moodboard, logo, then 3 truly different A4 posters and a presentation file, always 3 proposals per step with a stated favourite and a justification backed by a cultural reference, no AI-generated images, plus 13 creative mechanisms from reference ads |
 
 ## Example Prompts
 
