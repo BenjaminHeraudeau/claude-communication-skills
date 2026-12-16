@@ -1,7 +1,7 @@
 # Communication Skills
 
-[![Stars](https://img.shields.io/github/stars/BenjaminHeraudeau/communication-skills?style=flat&logo=github&color=yellow)](https://github.com/BenjaminHeraudeau/communication-skills/stargazers)
-[![Forks](https://img.shields.io/github/forks/BenjaminHeraudeau/communication-skills?style=flat&logo=github&color=blue)](https://github.com/BenjaminHeraudeau/communication-skills/network/members)
+[![Stars](https://img.shields.io/github/stars/bheraudeau/communication-skills?style=flat&logo=github&color=yellow)](https://github.com/bheraudeau/communication-skills/stargazers)
+[![Forks](https://img.shields.io/github/forks/bheraudeau/communication-skills?style=flat&logo=github&color=blue)](https://github.com/bheraudeau/communication-skills/network/members)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey?style=flat)](LICENSE)
 
 > [!NOTE]
@@ -20,7 +20,7 @@ In Claude.ai or the Claude apps, zip the skill folder (for example `skills/commu
 From the command line:
 
 ```bash
-git clone https://github.com/BenjaminHeraudeau/communication-skills.git
+git clone https://github.com/bheraudeau/communication-skills.git
 mkdir -p ~/.claude/skills
 cp -r communication-skills/skills/* ~/.claude/skills/
 ```
@@ -132,8 +132,8 @@ Contributions are welcome: fix a figure, add a platform sheet, translate a skill
 
 ## Star History
 
-[![Communication Skills star history](https://api.star-history.com/svg?repos=BenjaminHeraudeau/communication-skills&type=Date&theme=dark)](https://github.com/BenjaminHeraudeau/communication-skills/stargazers#gh-dark-mode-only)
-[![Communication Skills star history](https://api.star-history.com/svg?repos=BenjaminHeraudeau/communication-skills&type=Date)](https://github.com/BenjaminHeraudeau/communication-skills/stargazers#gh-light-mode-only)
+[![Communication Skills star history](https://api.star-history.com/svg?repos=bheraudeau/communication-skills&type=Date&theme=dark)](https://github.com/bheraudeau/communication-skills/stargazers#gh-dark-mode-only)
+[![Communication Skills star history](https://api.star-history.com/svg?repos=bheraudeau/communication-skills&type=Date)](https://github.com/bheraudeau/communication-skills/stargazers#gh-light-mode-only)
 
 ## License
 
@@ -144,6 +144,6 @@ This work is licensed under the [Creative Commons Attribution 4.0 International 
 >
 > ```text
 > Based on "Communication Skills" by Benjamin Héraudeau
-> (https://github.com/BenjaminHeraudeau/communication-skills), licensed under CC BY 4.0.
+> (https://github.com/bheraudeau/communication-skills), licensed under CC BY 4.0.
 > Changes: <describe what you changed>.
 > ```
